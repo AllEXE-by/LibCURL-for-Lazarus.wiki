@@ -1,1 +1,1 @@
-Welcome to the gps wiki!
+Добро пожаловать в LibCURL for Lazarus Wiki!
